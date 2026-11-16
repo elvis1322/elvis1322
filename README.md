@@ -1,59 +1,128 @@
 # Hi there, I'm Elvis Zogaj! 👋
 
-🚀 **Software Engineer & .NET Developer** | Computer Science @ UBT
+### Software Developer | C# & .NET | Backend-Focused | Computer Science @ UBT
 
-I am a final-year Computer Science student at UBT, specializing in full-stack software development with a primary focus on the **.NET ecosystem** and **React**. My passion lies in architecting secure, efficient, and scalable web applications using modern practices like Clean Architecture, RESTful APIs, and robust database design.
+I'm a final-year Computer Science student at the **University for Business and Technology (UBT)**, passionate about building reliable, secure, and maintainable software applications.
 
-Currently, I am leading the full-stack development of a feature-rich Appointment Booking System, implementing custom JWT authentication, real-time messaging, and payment integration. Driven by software excellence, I continuously focus on clean code, solid design patterns (Repository/Service), and Quality Assurance across the Software Testing Life Cycle (STLC).
+My primary focus is **Backend Development with C# and ASP.NET Core**, with practical experience in designing RESTful APIs, implementing application architecture, managing relational databases, and developing secure authentication systems.
 
----
+I enjoy solving engineering problems, applying clean code principles, and building applications with a strong emphasis on maintainability, scalability, and software quality. I also have experience with React and TypeScript, allowing me to contribute to full-stack development.
 
-### 🛠 Tech Stack & Skills
+Currently, I'm continuously expanding my knowledge of software architecture, backend engineering, and modern development practices through internships and hands-on projects.
 
-* **Backend:** C#, .NET Core / ASP.NET Core, Entity Framework Core, Java, PHP, RESTful APIs, SignalR, JWT Authentication
-* **Frontend:** React, TypeScript, JavaScript, Material UI, HTML5, CSS3
-* **Databases:** SQL Server, MySQL, MongoDB
-* **Architecture & Testing:** Clean Architecture, Repository/Service Patterns, STLC (Software Testing Life Cycle), SDLC (Agile/Scrum)
-* **Tools & DevOps:** Git, GitHub, Docker, Postman
+## 🛠 Tech Stack & Skills
 
----
+**Languages & Backend Development**
+- C#, .NET, ASP.NET Core
+- Java, PHP
+- Entity Framework Core
+- RESTful API Development
+- SignalR, JWT Authentication
 
-### 📂 Featured Projects
+**Frontend Development**
+- React, TypeScript, JavaScript
+- HTML5, CSS3
+- Material UI
 
-#### 🗓 [Appointment Booking System](https://github.com/elvis1322/Appointment-booking-system)
+**Databases**
+- Microsoft SQL Server
+- MySQL
+- MongoDB
+
+**Architecture & Software Engineering**
+- Clean Architecture & Onion Architecture
+- Repository & Service Patterns
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Database Design & Management
+- SDLC & STLC
+
+**Tools & Technologies**
+- Git & GitHub
+- Docker
+- Postman
+
+## 💻 Featured Projects
+
+### 🏢 Asset Management System
+**Backend Developer | ASP.NET Core**
+
+- Designed a multi-layered backend using Onion Architecture and Clean Code principles.
+- Developed RESTful APIs using ASP.NET Core and Entity Framework Core.
+- Implemented role-based authorization and JWT authentication with refresh token management.
+- Designed relational database structures and implemented complex business rules.
+- Developed asset assignment, department management, and access control functionality.
+- Integrated Redis caching and background services.
+
+**Technologies:** C#, ASP.NET Core, SQL Server, Entity Framework Core, Redis, JWT.
+
+### 🗓 Appointment Booking System
 **Full-Stack Developer & Team Lead**
-* Architected a clean, multi-layer backend in ASP.NET Core using custom JWT & Refresh Token authentication.
-* Integrated real-time communication hubs (SignalR) and payment gateway processing (Stripe).
-* Designed dynamic, responsive React interfaces for seamless booking and scheduling management.
-* Led a 4-member development team through sprint coordination and architectural planning.
 
-#### ☕ [Java Internship Projects](https://github.com/elvis1322/Java-Internship-Projects)
-**Java Development Intern @ Codveda Technologies**
-* Built and delivered 9 core and advanced Java applications demonstrating OOP principles, data structures, and multithreading.
-* Implemented custom binary search trees, File I/O operations, multithreaded network chat applications via Java Sockets, and JDBC database connectivity.
+- Developed a multi-layered backend using ASP.NET Core.
+- Implemented authentication and authorization using JWT and refresh tokens.
+- Integrated real-time communication using SignalR and payment processing with Stripe.
+- Developed responsive frontend interfaces using React.
+- Coordinated development tasks and collaborated with a four-member development team.
 
-#### 🏠 [SmartSpace](https://github.com/GentiR-ui/SmartSpace)
+**Technologies:** C#, ASP.NET Core, React, SQL Server, SignalR, Stripe.
+
+### ☕ Java Development Internship
+**Java Development Intern | Codveda Technologies**
+
+- Developed Java applications through structured practical assignments.
+- Applied Object-Oriented Programming principles, data structures, and multithreading.
+- Implemented binary search trees, file handling, and JDBC database connectivity.
+- Explored network communication through Java Sockets.
+
+**Technologies:** Java, OOP, JDBC, Multithreading, Data Structures.
+
+### 🏠 SmartSpace
 **Collaborative Full-Stack Project**
-* Developed reusable React frontend components and integrated secure RESTful endpoints.
-* Managed team workflows and codebase integrity using structured Git branching strategies.
 
-#### 🏫 [WebSchool](https://github.com/Jahirq1/WebSchool)
+- Developed reusable React components and integrated RESTful backend endpoints.
+- Contributed to frontend-backend integration and application functionality.
+- Used structured Git branching strategies for version control and team collaboration.
+
+**Technologies:** React, JavaScript, REST APIs, Git.
+
+### 🏫 WebSchool
 **Backend Developer**
-* Designed relational MySQL schema and developed backend data handling in PHP with rigorous server-side validation.
+
+- Designed relational database structures using MySQL.
+- Implemented backend functionality using PHP.
+- Applied server-side validation and database operations.
+
+**Technologies:** PHP, MySQL, HTML, CSS.
+
+## 💼 Professional Experience
+
+**Backend Developer Intern | KS-APS**  
+*August 2026 – October 2026 | Prishtinë, Kosovo*
+
+- Developed backend functionality using C# and ASP.NET Core.
+- Worked with RESTful APIs and application business logic.
+- Applied Clean Architecture and Repository/Service patterns.
+- Worked with SQL Server and Entity Framework Core for database operations and migrations.
+- Gained practical experience in debugging, code organization, and maintainable software development.
+
+## 🎓 Education
+
+**B.S. in Computer Science**  
+University for Business and Technology (UBT)  
+Prishtinë, Kosovo | 2023 – Present
+
+Expected Graduation: February 2027
+
+**Areas of Interest:** Software Engineering, Backend Development, Software Architecture, Database Systems, and Web Security.
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/elvis-zogaj](https://linkedin.com/in/elvis-zogaj)
+- **GitHub:** [github.com/elvis1322](https://github.com/elvis1322)
+- **Email:** elviszogaj12@gmail.com
+- **Location:** Kosovo 🇽🇰
 
 ---
 
-### 🎓 Education & Growth
-
-* **B.S. in Computer Science** — University for Business and Technology (UBT) *(2023 – Present)*
-* **Focus Areas:** Advanced .NET Development, Clean Architecture, Quality Assurance (STLC), and Scalable Web Systems.
-
----
-
-### 📫 Connect With Me
-
-* **LinkedIn:** [linkedin.com/in/elvis-zogaj](https://linkedin.com/in/elvis-zogaj)
-* **Email:** elviszogaj12@gmail.com
-* **Location:** Kline, Kosovo 🇽🇰
-
-> *"Dedicated to mastering software development through continuous learning, clean architecture, and practical engineering."*
+*"Building reliable software through clean architecture, continuous learning, and practical engineering."*
