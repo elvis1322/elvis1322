@@ -1,25 +1,25 @@
 # Hi there, I'm Elvis Zogaj! 👋
 
-### Software Developer | C# & .NET | Backend-Focused | Computer Science @ UBT
+### Software Developer | C# & .NET | Backend & Software Engineering | CS @ UBT
 
-I'm a final-year Computer Science student at the **University for Business and Technology (UBT)**, passionate about building reliable, secure, and maintainable software applications.
+I'm a Computer Science student at **University for Business and Technology (UBT)**, focused on building reliable, secure, and maintainable software applications.
 
-My primary focus is **Backend Development with C# and ASP.NET Core**, with practical experience in developing RESTful APIs, implementing software architecture, managing relational databases, and building secure authentication systems.
+My primary technologies are **C#, ASP.NET Core, and .NET**, with practical experience in backend development, RESTful API design, database management, authentication, and software architecture.
 
-I enjoy solving engineering problems, applying clean code principles, and developing applications with an emphasis on maintainability, scalability, and software quality. I also have experience with frontend technologies, particularly React, allowing me to contribute to full-stack development.
+I enjoy solving engineering problems, applying clean code principles, and designing well-structured applications. I also work with React and TypeScript, allowing me to contribute to full-stack development.
 
-Currently, I'm continuously expanding my knowledge of backend engineering, software architecture, and modern development practices through professional internships, collaborative development, and hands-on projects.
+Currently, I'm expanding my software engineering skills through professional internships, collaborative development, and hands-on projects.
 
 ---
 
-## 🛠 Tech Stack & Skills
+## 🛠️ Technical Skills
 
-**Languages**
+**Programming Languages**
 - C#
 - Java
 - JavaScript
+- TypeScript
 - SQL
-- HTML5 & CSS3
 
 **Backend Development**
 - .NET 8 / 9 / 10
@@ -32,24 +32,34 @@ Currently, I'm continuously expanding my knowledge of backend engineering, softw
 
 **Frontend Development**
 - React
+- TypeScript
 - Vite
 - Material UI (MUI)
+- HTML5 & CSS3
 
-**Databases**
+**Databases & Caching**
 - Microsoft SQL Server
 - MySQL
 - MongoDB
+- Redis
 
 **Architecture & Software Engineering**
 - Clean Architecture
 - Onion Architecture
+- Domain-Driven Design (DDD)
+- N-Layered Architecture
 - Repository & Service Patterns
 - Object-Oriented Programming (OOP)
 - SOLID Principles
 - Database Design & Management
-- Agile Development
 
-**Tools & Technologies**
+**Integrations & Security**
+- Stripe Payment Integration
+- JWT Authentication
+- Role-Based Authorization
+- Refresh Token Management
+
+**Tools & Development**
 - Git & GitHub
 - Docker
 - Postman
@@ -59,50 +69,55 @@ Currently, I'm continuously expanding my knowledge of backend engineering, softw
 ## 💻 Featured Projects
 
 ### 🏢 Asset Management System
-**Backend Developer | June 2026 – October 2026**
 
-A backend-focused asset management application built with ASP.NET Core, emphasizing clean architecture, secure authentication, data consistency, and background processing.
+**ASP.NET Core 10 | C# | SQL Server | Redis | EF Core | JWT**
 
-- **Backend Architecture:** Developed RESTful APIs using ASP.NET Core 10, Onion Architecture, Clean Code principles, and Repository/Service patterns.
-- **Database & Data Management:** Designed relational data models using SQL Server and EF Core, implementing migrations, stored procedures, and database triggers.
-- **Security & Authentication:** Implemented JWT authentication, custom refresh token rotation, role-based authorization, and token revocation mechanisms.
-- **Performance & Background Services:** Integrated Redis caching, cache invalidation, and background services for scheduled asset notifications and dashboard updates.
+A backend-focused asset management application built with an emphasis on clean architecture, data consistency, security, and performance.
 
-**Technologies:** C#, ASP.NET Core 10, SQL Server, Entity Framework Core, Redis, JWT.
+- **Backend Architecture:** Designed and developed a RESTful backend using ASP.NET Core 10, Onion Architecture, Clean Code principles, and Repository/Service patterns.
+- **Database Engineering:** Designed relational database structures and implemented Entity Framework Core migrations, stored procedures, and database triggers to support data operations and consistency.
+- **Authentication & Security:** Implemented JWT authentication, custom refresh token rotation, role-based authorization, and token revocation mechanisms using Redis.
+- **Performance & Background Processing:** Integrated Redis caching, cache invalidation, and background services for scheduled asset expiration notifications and dashboard updates.
 
-### 🗓 Appointment Booking System
-**Full-Stack Developer & Team Lead | March 2026 – June 2026**
+**Technologies:** C#, ASP.NET Core 10, SQL Server, Entity Framework Core, Redis, JWT, Stored Procedures, Database Triggers.
 
-A full-stack appointment booking application developed with ASP.NET Core and React, featuring secure authentication, database integration, and real-time communication.
+### 📅 Appointment Booking System
 
-- **Backend Architecture:** Developed the server-side infrastructure using ASP.NET Core 10, implementing JWT authentication and custom refresh tokens for session security.
-- **Database & Synchronization:** Designed a unified data layer using SQL Server and MongoDB for transactional and document storage.
-- **Real-Time Communication:** Integrated SignalR for instant notifications and real-time communication.
-- **Frontend Development:** Built responsive client-side modules using React (Vite) and Material UI, focusing on authentication, registration workflows, and profile dashboards.
+**ASP.NET Core 10 | React | TypeScript | SQL Server | MongoDB | SignalR | Stripe**
 
-**Technologies:** C#, ASP.NET Core 10, React, SQL Server, MongoDB, SignalR.
+A full-stack appointment booking application featuring secure authentication, payment integration, database management, and real-time communication.
+
+- **Backend Architecture:** Developed backend functionality using ASP.NET Core 10, implementing JWT authentication and custom refresh token management.
+- **Database Management:** Integrated SQL Server and MongoDB for relational and document-based data storage.
+- **Payment Integration:** Integrated Stripe to support secure online payment processing within the appointment booking workflow.
+- **Real-Time Communication:** Implemented SignalR for real-time notifications and communication.
+- **Frontend Development:** Built responsive interfaces using React, Vite, and Material UI.
+
+**Technologies:** C#, ASP.NET Core 10, React, TypeScript, SQL Server, MongoDB, SignalR, Stripe.
 
 ### 🏢 SmartSpace – Workspace Management Application
-**Full-Stack Developer | University Project at UBT**
 
-A full-stack web application developed as a university software engineering project, following Clean Architecture, Domain-Driven Design (DDD), and modern software development practices.
+**.NET 9 | React 18 | TypeScript | EF Core | Supabase | DDD**
 
-- **Backend Architecture:** Developed a .NET 9 backend following Clean Architecture, with separate API, Application, Domain, and Infrastructure layers.
+A university software engineering project focused on workspace management, built using modern architecture and domain-driven design principles.
+
+- **Backend Architecture:** Structured the backend into API, Application, Domain, and Infrastructure layers using Clean Architecture principles.
 - **Domain-Driven Design:** Applied DDD principles, including domain entities, value objects, domain exceptions, and structured business logic.
 - **Frontend Development:** Built a Single Page Application (SPA) using React 18, TypeScript, and Vite.
 - **Authentication & Integration:** Integrated Supabase for authentication and backend services.
-- **Application Structure:** Used Entity Framework Core for database access and migrations, and React Router for frontend navigation.
+- **Data Access:** Used Entity Framework Core for database access and migrations, and React Router for frontend navigation.
 
 **Technologies:** C#, .NET 9, Entity Framework Core, React 18, TypeScript, Vite, React Router, Supabase, Clean Architecture, DDD.
 
 ### 🏫 WebSchool – Administrative Portal
-**Backend Developer | Academic Project**
 
-An academic administrative portal focused on student enrollment and faculty information management.
+**PHP | MySQL | HTML | CSS | JavaScript**
 
-- Designed structured MySQL databases for student enrollment and faculty profiles.
-- Implemented backend functionality using PHP.
-- Applied server-side input sanitization and validation.
+An academic administrative portal focused on managing student enrollment and faculty information.
+
+- Designed structured relational MySQL databases for student enrollment and faculty information.
+- Implemented server-side functionality using PHP.
+- Applied server-side input validation and sanitization.
 - Developed database operations to support reliable data persistence.
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
@@ -111,27 +126,28 @@ An academic administrative portal focused on student enrollment and faculty info
 
 ## 💼 Professional Experience
 
-### Backend Developer Intern | KS-APS
+### Backend Developer Intern – KS-APS
 *August 2026 – October 2026 | Prishtinë, Kosovo | Hybrid*
 
-- Developed RESTful APIs and backend features using C# and ASP.NET Core, implementing business logic and core system functionality.
-- Applied Clean Architecture principles and Repository/Service patterns to build modular, maintainable, and well-structured code.
+- Developed RESTful APIs and backend features using C# and ASP.NET Core.
+- Applied Clean Architecture principles and Repository/Service patterns to build modular and maintainable code.
 - Managed data access and database migrations using Entity Framework Core and SQL Server.
 - Diagnosed and resolved backend issues to improve application reliability and code quality within a collaborative development environment.
 
-### Java Development Intern | Codveda Technologies
+### Java Development Intern – Codveda Technologies
 *May 2026 – June 2026 | Remote*
 
 - Developed basic backend features using Java through structured, level-based practical assignments.
 - Practiced Object-Oriented Programming, debugging, exception handling, and basic software design principles.
-- Improved problem-solving skills by implementing assigned tasks and reviewing code to understand common development practices.
+- Improved problem-solving skills through practical programming tasks and code reviews.
 
-### Project Manager & Applied Tech Lead | UBT Academic Software Teams
+### Project Manager & Applied Tech Lead – UBT Academic Software Teams
 *March 2026 – July 2026 | Prishtinë, Kosovo*
 
-- Led a cross-functional team of four members through sprint planning, software architecture discussions, and Agile development cycles.
-- Coordinated software architecture discussions and promoted consistent coding standards across shared team repositories.
-- Applied Repository and Service patterns to improve code organization, reduce duplication, and maintain separation of concerns.
+- Led a team of four members through project planning, sprint coordination, and Agile development cycles.
+- Coordinated technical discussions and software architecture decisions.
+- Promoted consistent coding standards and separation of concerns across shared team repositories.
+- Applied Repository and Service patterns to improve code organization and reduce duplication.
 
 ---
 
@@ -152,6 +168,7 @@ Prishtinë, Kosovo | 2023 – Present
 - Web Security
 
 **Technical Interests:**
+
 Backend Development, Software Architecture, RESTful API Design, Database Management, and Secure Application Development.
 
 ---
@@ -164,13 +181,13 @@ Backend Development, Software Architecture, RESTful API Design, Database Managem
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect!
 
-- **LinkedIn:** [linkedin.com/in/elvis-zogaj](https://linkedin.com/in/elvis-zogaj)
+- **LinkedIn:** [linkedin.com/in/elvis-zogaj](https://www.linkedin.com/in/elvis-zogaj/)
 - **GitHub:** [github.com/elvis1322](https://github.com/elvis1322)
 - **Email:** elviszogaj12@gmail.com
 - **Location:** Kosovo 🇽🇰
 
 ---
 
-*"Building reliable software through clean architecture, continuous learning, and practical engineering."*
+*Building reliable software through clean architecture, continuous learning, and practical engineering.*
